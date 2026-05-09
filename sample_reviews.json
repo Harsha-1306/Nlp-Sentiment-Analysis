@@ -1,0 +1,17 @@
+[
+  {"text": "I absolutely love this product, it exceeded all my expectations!", "label": "positive"},
+  {"text": "Fantastic service, would highly recommend to everyone.", "label": "positive"},
+  {"text": "Best purchase I've made this year. Works perfectly.", "label": "positive"},
+  {"text": "Great quality and fast delivery. Very happy.", "label": "positive"},
+  {"text": "Wonderful experience from start to finish. Will buy again.", "label": "positive"},
+  {"text": "This is the worst product I've ever bought. Complete waste of money.", "label": "negative"},
+  {"text": "Terrible customer service. Would not recommend.", "label": "negative"},
+  {"text": "Broke after two days. Extremely disappointed.", "label": "negative"},
+  {"text": "Do not buy this. Awful quality and overpriced.", "label": "negative"},
+  {"text": "Very frustrating experience. Nothing worked as described.", "label": "negative"},
+  {"text": "It's okay. Does what it says but nothing special.", "label": "neutral"},
+  {"text": "Average quality for the price. Nothing remarkable.", "label": "neutral"},
+  {"text": "Neither great nor bad. Got what I paid for.", "label": "neutral"},
+  {"text": "Decent product. Met my basic expectations.", "label": "neutral"},
+  {"text": "It works fine. Not impressed but not disappointed either.", "label": "neutral"}
+]
